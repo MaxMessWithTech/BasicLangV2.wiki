@@ -35,5 +35,13 @@ _If you're new to programming, a function is essentially a part of code that doe
 
 Then we also have "print("Hello World")". This line calls the print function, whatever gets passed to the print function will be put in the log. (Make sure you've selected the log tab). Notice how there is 1 indention level following the "run:" declaration, the interpreter will read everything following the "run:" declaration above the indention level of 1, and will be read until the indention drops to less than 1. * Note: an indention is when you press your tab button, **note that it must be a tab press and cannot be spaces**. 
 
-## Add a function
+## Add your first function!
+```
+function:
+	print("Hello World")
 
+run:
+	function()
+```
+### Why does this work?
+At the top there's a decloration
