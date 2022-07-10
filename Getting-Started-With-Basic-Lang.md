@@ -44,4 +44,4 @@ run:
 	function()
 ```
 ### Why does this work?
-At the top there's a decloration
+At the top, there's a declaration
