@@ -11,6 +11,10 @@ BLACK, RED, GREEN, YELLOW, BLUE, MAGENTA, CYAN, WHITE, BOLD, UNDERLINE, REVERSED
 # customListToStr(not for use in custom modules)
 **Description** - Converts for the Declaration Interpreter, as it needs a for loop to be converted into something that looks like multiple args to the Declaration Interpreter
 
+# Decloration Interpreter
+**Description** - Takes a string line, splits it by args in the line, then finds all vars and other data types, and converts them to their python data types and classes. It then returns a list with all the arguments, with each argument a concatenated value. In addition, it also returns a list of used data types, and if the line was valid. The decInterp.py file only manages the high level of arguments, then it passes it on to the partInterp.py file for the low-level conversion. 
+## Arguments
+
 
 1) decInterp.decInterp[fixedLine, varGetCallback, sendError]: See Utility File Reference
 **RETURNS:**
