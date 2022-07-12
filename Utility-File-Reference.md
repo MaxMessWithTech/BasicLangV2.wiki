@@ -31,7 +31,7 @@ BLACK, RED, GREEN, YELLOW, BLUE, MAGENTA, CYAN, WHITE, BOLD, UNDERLINE, REVERSED
 `decInterp.decInterp["\"Hello World\"", varGetCallback[func], sendError[func]]` 
 See [Custom Library Creation](https://github.com/MaxMessWithTech/BasicLangV2/wiki/Custom-Library-Creation)
 
-# Interpret Object [Should never be nessicary]
+# Interpret Object [Should never be necessary]
 **Description** - Creates an object based on the declaration. Essentially, it finds the object associated with the string declaration, then it creates that object and passes it back. 
 ## Arguments
 1) line
