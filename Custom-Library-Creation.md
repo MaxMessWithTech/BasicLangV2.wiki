@@ -47,7 +47,7 @@ class NameOfPackage:
 2) varGetCallback[function(varName[str])]: Function to get a var object based on a name
 3) funcCallback: don't use, this is for internal handling 
 ### Functions
-1) decInterp.decInterp[fixedLine, varGetCallback, sendError]: See Utility File Reference
+1) decInterp.decInterp[fixedLine, varGetCallback, sendError]: See [Utility File Reference](https://github.com/MaxMessWithTech/BasicLangV2/wiki/Utility-File-Reference#decloration-interpreter)
 
 ## fixLine - Removes unnecessary tabs, new lines, and the declaration
 
